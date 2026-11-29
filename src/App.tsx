@@ -149,7 +149,7 @@ function App() {
           </div>
 
           {/* Small trust points */}
-          <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium text-brown/70">
+          <div className="mt-6 flex flex-wrap md:gap-x-6 gap-x-4 gap-y-3 text-sm font-medium text-brown/70">
             <span>✦ Freshly prepared</span>
             <span>✦ Nigerian flavours</span>
             <span>✦ Event catering</span>
@@ -438,9 +438,21 @@ function App() {
               </div>
             </div>
             {/* Right side - About Ruky + image */}
-            <div className="grid grid-cols-[1fr_auto] items-start gap-8">
+            {/* Right side - About Ruky + image */}
+            <div className="flex flex-col gap-8 lg:grid lg:grid-cols-[1fr_auto] lg:items-start">
+              {/* About image */}
+              <div className="order-1 lg:order-2 lg:max-w-[240px]">
+                <div className="overflow-hidden rounded-[2rem]">
+                  <img
+                    src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=85"
+                    alt="Rukyscravings food being prepared"
+                    className="h-[280px] w-full object-cover transition-transform duration-700 hover:scale-105 lg:h-[320px]"
+                  />
+                </div>
+              </div>
+
               {/* About text */}
-              <div>
+              <div className="order-2 lg:order-1">
                 <h2 className="text-3xl font-black leading-tight tracking-tight md:text-4xl">
                   About Ruky
                 </h2>
@@ -457,17 +469,6 @@ function App() {
                 >
                   Learn More
                 </a>
-              </div>
-
-              {/* About image */}
-              <div className="sm:max-w-[240px] sm:justify-self-end">
-                <div className="overflow-hidden rounded-[2rem]">
-                  <img
-                    src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=85"
-                    alt="Rukyscravings food being prepared"
-                    className="h-[280px] w-full object-cover transition-transform duration-700 hover:scale-105 sm:h-[320px]"
-                  />
-                </div>
               </div>
             </div>
           </div>
