@@ -474,6 +474,113 @@ function App() {
           </div>
         </div>
       </section>
+      {/* Footer */}
+      <footer className="bg-dark-brown px-6 py-14 text-cream md:px-12 md:py-16">
+        <div className="mx-auto max-w-7xl">
+          {/* Main footer content */}
+          <div className="grid gap-10 lg:grid-cols-[1.5fr_1fr_1fr]">
+            {/* Brand */}
+            <div className="max-w-sm">
+              <a href="#home" className="text-2xl font-black tracking-tight">
+                Ruky<span className="text-orange">s</span>cravings
+              </a>
+
+              <p className="mt-4 text-sm leading-6 text-cream/65">
+                Delicious everyday meals and beautifully catered events, made
+                with care and served with love.
+              </p>
+
+              <a
+                href="#order"
+                className="mt-6 inline-block rounded-full bg-orange px-6 py-3 text-sm font-semibold text-white transition-transform hover:scale-105"
+              >
+                Order Now
+              </a>
+            </div>
+
+            {/* Quick links */}
+            <div>
+              <h3 className="text-sm font-bold uppercase tracking-[0.15em] text-light-orange">
+                Explore
+              </h3>
+
+              <div className="mt-5 flex gap-3 text-sm text-cream/70">
+                <a href="#home" className="transition-colors hover:text-orange">
+                  Home
+                </a>
+
+                <a href="#menu" className="transition-colors hover:text-orange">
+                  Menu
+                </a>
+
+                <a
+                  href="#catering"
+                  className="transition-colors hover:text-orange"
+                >
+                  Catering
+                </a>
+
+                <a
+                  href="#about"
+                  className="transition-colors hover:text-orange"
+                >
+                  About
+                </a>
+              </div>
+            </div>
+
+            {/* Contact */}
+            <div>
+              <h3 className="text-sm font-bold uppercase tracking-[0.15em] text-light-orange">
+                Get in touch
+              </h3>
+
+              <div className="mt-5 flex flex-col gap-3 text-sm text-cream/70">
+                <a
+                  href="tel:+2340000000000"
+                  className="transition-colors hover:text-orange"
+                >
+                  +234 000 000 0000
+                </a>
+
+                <a
+                  href="mailto:hello@rukyscravings.com"
+                  className="transition-colors hover:text-orange"
+                >
+                  hello@rukyscravings.com
+                </a>
+
+                <a
+                  href="#order"
+                  className="transition-colors hover:text-orange"
+                >
+                  Place an Order →
+                </a>
+              </div>
+            </div>
+          </div>
+
+          {/* Divider */}
+          <div className="my-10 h-px bg-cream/10" />
+
+          {/* Bottom footer */}
+          <div className="flex flex-col gap-4 text-sm text-cream/50 sm:flex-row sm:items-center sm:justify-between">
+            <p>
+              © {new Date().getFullYear()} Rukyscravings. All rights reserved.
+            </p>
+
+            <div className="flex gap-5">
+              <a href="https://www.instagram.com/rukyscravings" className="transition-colors hover:text-orange">
+                Instagram
+              </a>
+
+              <a href="#" className="transition-colors hover:text-orange">
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </footer>
     </main>
   );
 }
