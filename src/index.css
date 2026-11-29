@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/*
+  Rukyscravings design system
+
+  We are keeping the colors here so the entire website
+  stays consistent with the visual concept we agreed on.
+*/
+@theme {
+  --color-cream: #fff7eb;
+  --color-brown: #4a1f0f;
+  --color-dark-brown: #2b140b;
+  --color-orange: #e85d04;
+  --color-light-orange: #f7c58b;
+  --color-dark-cream: #f2dfc5;
+}
