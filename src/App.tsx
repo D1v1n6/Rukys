@@ -163,7 +163,7 @@ function App() {
 
           <div className="relative overflow-hidden rounded-[2rem]">
             <img
-              src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=1200&q=85"
+              src="https://chowdeck.com/store/_next/image?q=75&url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2F2025%2F2025-10-29%2F15fIRP0lg0Rk53vwn8Gw0.jpeg&w=3840"
               alt="Delicious Nigerian-inspired food"
               className="h-[400px] w-full object-cover md:h-[400px]"
             />
@@ -296,8 +296,8 @@ function App() {
             <article>
               <div className="overflow-hidden rounded-[1.75rem]">
                 <img
-                  src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=85"
-                  alt="Delicious Nigerian meal"
+                  src="https://chowdeck.com/store/_next/image?q=75&url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2F2026%2F2026-04-09%2FkUDeCiFaKT8EtMqTS3nbl.jpeg&w=3840"
+                  alt="Jollof rice with chicken"
                   className="h-[300px] w-full object-cover transition-transform duration-500 hover:scale-105 sm:h-[340px] md:h-[360px]"
                 />
               </div>
@@ -315,17 +315,18 @@ function App() {
             <article>
               <div className="overflow-hidden rounded-[1.75rem]">
                 <img
-                  src="https://images.unsplash.com/photo-1604329760661-e71dc83c3f44?auto=format&fit=crop&w=900&q=85"
-                  alt="Nigerian rice dish"
+                  src="https://files.chowdeck.com/fit-in/1200x675/images/2025/2025-10-29/15fIRP0lg0Rk53vwn8Gw0.jpeg"
+                  alt="Fried rice with chicken"
                   className="h-[300px] w-full object-cover transition-transform duration-500 hover:scale-105 sm:h-[340px] md:h-[360px]"
                 />
               </div>
 
               <div className="mt-4">
-                <h3 className="text-xl font-black">Fried Rice</h3>
+                <h3 className="text-xl font-black">Spaghetti & Chicken</h3>
 
-                <p className="mt-1 text-sm text-brown/60">
-                  Fresh, colourful and perfectly seasoned.
+                <p className="mt-1 text-sm leading-6 text-brown/70">
+                  Deliciously seasoned spaghetti served with tender chicken,
+                  made fresh and packed with flavour.
                 </p>
               </div>
             </article>
@@ -570,7 +571,10 @@ function App() {
             </p>
 
             <div className="flex gap-5">
-              <a href="https://www.instagram.com/rukyscravings" className="transition-colors hover:text-orange">
+              <a
+                href="https://www.instagram.com/rukyscravings"
+                className="transition-colors hover:text-orange"
+              >
                 Instagram
               </a>
 
