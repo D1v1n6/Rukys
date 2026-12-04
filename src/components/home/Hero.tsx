@@ -4,7 +4,7 @@ const Hero = () => {
   return (
     <section className="mx-auto max-w-[1400px] px-4 py-5 md:px-6 md:py-0">
       <div
-        className="relative min-h-[440px] overflow-hidden rounded-[2rem] bg-dark-brown bg-cover bg-right bg-no-repeat md:min-h-[460px]"
+        className="relative min-h-[380px] overflow-hidden rounded-[2rem] bg-dark-brown bg-cover bg-right bg-no-repeat md:min-h-[460px]"
         style={{
           backgroundImage:
             "url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85')",
@@ -31,17 +31,17 @@ const Hero = () => {
             with care and served with love.
           </p>
 
-          <div className="mt-7 flex flex-wrap gap-3">
+          <div className="mt-7 flex gap-3">
             <Link
               to="/menu"
-              className="rounded-full bg-orange px-6 py-3.5 text-sm font-semibold text-white transition-transform hover:scale-[1.02]"
+              className="rounded-full bg-orange px-5 py-3.5 text-sm font-semibold text-white transition-transform hover:scale-[1.02]"
             >
               Explore Menu
             </Link>
 
             <Link
               to="/catering"
-              className="rounded-full border border-cream/40 px-6 py-3.5 text-sm font-semibold text-cream transition-colors hover:bg-cream hover:text-dark-brown"
+              className="rounded-full border border-cream/40 px-5 py-3.5 text-sm font-semibold text-cream transition-colors hover:bg-cream hover:text-dark-brown"
             >
               Book Catering
             </Link>
