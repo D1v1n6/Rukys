@@ -10,15 +10,17 @@ function BottomMobileNav() {
   ];
 
   return (
-    <nav className="fixed bottom-0 left-0 right-0 z-50 border-t border-border bg-cream md:hidden">
-      <div className="mx-auto flex max-w-md items-center justify-around px-2 py-3">
+    <nav className="fixed inset-x-0 bottom-[calc(1rem+env(safe-area-inset-bottom))] z-50 px-3 md:hidden">
+      <div className="mx-auto grid max-w-md grid-cols-5 items-center gap-1 rounded-[1.5rem] border border-nav/95 bg-white p-1.5 shadow-xl backdrop-blur-md">
         {navItems.map((item) => (
           <NavLink
             key={item.path}
             to={item.path}
             className={({ isActive }) =>
-              `flex flex-1 flex-col items-center gap-1 text-xs font-medium transition-colors ${
-                isActive ? "text-orange" : "text-brown hover:text-orange"
+              `flex flex-col items-center justify-center gap-1 rounded-xl px-1 py-2 text-xs font-medium transition-colors ${
+                isActive
+                  ? "bg-gold text-dark-brown"
+                  : "text-dark-brown hover:text-orange"
               }`
             }
           >
